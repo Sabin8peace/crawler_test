@@ -1,0 +1,1349 @@
+[
+    {
+        "category": "Embedded Industrial & IoT",
+        "families": [
+            {
+                "family_name": "Embedded Industrial & IoT",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/"
+            },
+            {
+                "family_name": "NXP i.MX8M Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/"
+            },
+            {
+                "family_name": "i.MX8M Plus SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-plus-som/"
+            },
+            {
+                "family_name": "i.MX8M Mini SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-mini-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-m/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M IIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8m-iiot-sbc/"
+            },
+            {
+                "family_name": "HummingBoard 8P Edge AI SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-ai-sbc/"
+            },
+            {
+                "family_name": "i.MX8 XLite SOM \u2013 V2X",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/i-mx-8xlite-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8 XLite SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8-xlite-sbc/"
+            },
+            {
+                "family_name": "AMD Ryzen R8000 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-family/"
+            },
+            {
+                "family_name": "Ryzen R8000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-som/"
+            },
+            {
+                "family_name": "Ryzen R8000 COM6 CompactNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/ryzen-r8000-com6-compact/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen R8000NEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/honeycomb-ryzen-r8000/"
+            },
+            {
+                "family_name": "Renesas RZ/V/G2 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/"
+            },
+            {
+                "family_name": "RZ/V2N SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2n-som/"
+            },
+            {
+                "family_name": "RZ/G2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2l-som/"
+            },
+            {
+                "family_name": "RZ/G2LC SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2lc-som/"
+            },
+            {
+                "family_name": "RZ/G2UL SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2ul-som/"
+            },
+            {
+                "family_name": "RZ/V2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2l-som/"
+            },
+            {
+                "family_name": "HummingBoard RZ SBCs SeriesNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/"
+            },
+            {
+                "family_name": "Embedded Networking",
+                "url": "https://www.solid-run.com/embedded-networking/"
+            },
+            {
+                "family_name": "NXP  Layerscape LX2 Family",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/"
+            },
+            {
+                "family_name": "LX2160A COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/cex7-lx2160/"
+            },
+            {
+                "family_name": "LX2-Lite SOM",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/lx2162a-som/"
+            },
+            {
+                "family_name": "ClearFog LX2-Lite SBC",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/clearfog-lx2-lite-single-board-computer-sbc/"
+            },
+            {
+                "family_name": "Marvell OCTEON TX2 CN9130 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/"
+            },
+            {
+                "family_name": "CN9132 COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cex7-cn913x-com/"
+            },
+            {
+                "family_name": "CN9130 SOM",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cn9130-som/"
+            },
+            {
+                "family_name": "ClearFog CN9130 SBC",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/clearfog-cn9130/"
+            },
+            {
+                "family_name": "AMD Ryzen V3000 Family",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-v3000-family/"
+            },
+            {
+                "family_name": "Ryzen V3000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-embedded-v3000-som/"
+            },
+            {
+                "family_name": "Ryzen V3000 CX7 COMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/ryzen-v3000-cx7-com/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen V3000NEW",
+                "url": "https://www.solid-run.com/embedded-networking/honeycomb-ryzen-v3000/"
+            },
+            {
+                "family_name": "Hailo Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hailo-family/"
+            },
+            {
+                "family_name": "Hailo-15 SOM",
+                "url": "https://www.solid-run.com/hailo-15-som/"
+            },
+            {
+                "family_name": "HummingBoard Hailo-15 AIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hummingboard-hailo-15-aiot-sbc/"
+            },
+            {
+                "family_name": "Industrial PC",
+                "url": "https://www.solid-run.com/industrial-computers/"
+            },
+            {
+                "family_name": "Bedrock RAI300NEW",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-rai300/"
+            },
+            {
+                "family_name": "Bedrock R8000",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-r8000/"
+            },
+            {
+                "family_name": "Bedrock V3000 Basic",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-v3000-basic/"
+            },
+            {
+                "family_name": "Edge Gateway",
+                "url": "https://www.solid-run.com/edge-gateway/"
+            },
+            {
+                "family_name": "CuBox-M",
+                "url": "https://www.solid-run.com/industrial-computers/cubox/"
+            },
+            {
+                "family_name": "SolidSense AIoTNEW",
+                "url": "https://www.solid-run.com/solidsense-aiot/"
+            },
+            {
+                "family_name": "SolidSense N8 IoT Gateway",
+                "url": "https://www.solid-run.com/edge-gateway-solidsense/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 8M GatewayNEW",
+                "url": "https://www.solid-run.com/iiot200-8m-gateway/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 RZ/G2L GatewayNEW",
+                "url": "https://www.solid-run.com/iiot-200-rz-g2l-gateway/"
+            },
+            {
+                "family_name": "SD-WAN & Security Edge",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/"
+            },
+            {
+                "family_name": "SolidWAN CN9131",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-cn9131-small-office/"
+            },
+            {
+                "family_name": "SolidWAN LX2162",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-lx2162-branch-office/"
+            },
+            {
+                "family_name": "Communication & Infrastructure Platforms",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/communication-infrastructure-platforms/"
+            },
+            {
+                "family_name": "ARM Servers & Workstation",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/"
+            },
+            {
+                "family_name": "HoneyComb 1U Server",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/honeycomb-servers-workstation/"
+            },
+            {
+                "family_name": "Pinout Planner Tool",
+                "url": "https://www.solid-run.com/pinout-tool/"
+            },
+            {
+                "family_name": "Customization & Branding",
+                "url": "https://www.solid-run.com/services/"
+            },
+            {
+                "family_name": "Operating Systems",
+                "url": "https://www.solid-run.com/operating-systems/"
+            },
+            {
+                "family_name": "Marvell ARMADA A388 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/"
+            },
+            {
+                "family_name": "NXP i.MX6 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/"
+            },
+            {
+                "family_name": "SolidSense N6 Indoor",
+                "url": "https://www.solid-run.com/solidsense-n6-edge-gateway/"
+            },
+            {
+                "family_name": "Aviation & Space",
+                "url": "https://www.solid-run.com/use-cases/aviation-and-space/"
+            },
+            {
+                "family_name": "Intelligent Mobility",
+                "url": "https://www.solid-run.com/use-cases/transportation/"
+            },
+            {
+                "family_name": "Industrial Automation",
+                "url": "https://www.solid-run.com/use-cases/industrial-automation/"
+            },
+            {
+                "family_name": "Medical Technology",
+                "url": "https://www.solid-run.com/use-cases/healthcare/"
+            },
+            {
+                "family_name": "Security & Defense",
+                "url": "https://www.solid-run.com/use-cases/security-and-defense/"
+            },
+            {
+                "family_name": "5G & Network Infrastructure",
+                "url": "https://www.solid-run.com/use-cases/5g-network-infrastructure/"
+            },
+            {
+                "family_name": "Edge Servers & Workstations",
+                "url": "https://www.solid-run.com/use-cases/edge-servers-and-workstations/"
+            },
+            {
+                "family_name": "Technical Support Overview",
+                "url": "https://www.solid-run.com/customer-support/"
+            },
+            {
+                "family_name": "Developer Center",
+                "url": "https://developer.resources.solid-run.com/wiki/spaces/developer/overview"
+            },
+            {
+                "family_name": "Community Forums",
+                "url": "https://community.solid-run.com/"
+            },
+            {
+                "family_name": "Quality & Reliability",
+                "url": "https://www.solid-run.com/quality/"
+            },
+            {
+                "family_name": "Product Compliance",
+                "url": "https://www.solid-run.com/quality/product-compliance/"
+            },
+            {
+                "family_name": "SKU Guide",
+                "url": "https://www.solid-run.com/solidrun-sku-guide/"
+            },
+            {
+                "family_name": "Press Room",
+                "url": "https://www.solid-run.com/press-room/"
+            },
+            {
+                "family_name": "Videos",
+                "url": "https://www.solid-run.com/videos/"
+            },
+            {
+                "family_name": "ESG: Responsibility & Sustainability",
+                "url": "https://www.solid-run.com/responsibility-sustainability/"
+            },
+            {
+                "family_name": "Corporate Business Ethics Policy",
+                "url": "https://www.solid-run.com/wp-content/uploads/2023/07/Corporate-Business-Ethics-Policy.pdf"
+            },
+            {
+                "family_name": "ESG Rating Certificate",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/02/Certificate_Emerging_EN_2024.pdf"
+            },
+            {
+                "family_name": "i.MX6 SOMs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/imx6-som/"
+            },
+            {
+                "family_name": "HummingBoard-i SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/hummingboard/"
+            },
+            {
+                "family_name": "A388 SOMs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/armada-som/"
+            },
+            {
+                "family_name": "ClearFog A388 SBCs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/clearfog/"
+            },
+            {
+                "family_name": "Industries",
+                "url": "https://www.solid-run.com/use-cases/"
+            },
+            {
+                "family_name": "Home",
+                "url": "https://www.solid-run.com"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/i.MX-8XL-V2X-Telematics-SOM-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/HummingBoard-i.MX-8XL-V2X-Telematics-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/12/i.MX8M-Plus-Datasheet-Dec2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/09/i.MX8M-Mini-SOM-Product-Brief.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/HummingBoard-Pulse-Datasheet-oct-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/HummingBoard-8P-Edg-AI-Hailo-8-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/i.MX6-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/HummingBoard-Edge-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/Renesas-RZ_G2LC-SOM-Datasheet-2025-.pdf"
+            },
+            {
+                "family_name": "HummingBoard RZ/G2LC Base SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-sbcs-series/hummingboard-rz-g2lc-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/HummingBoard-RZ_G2LC-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "View Product",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/hummingboard-rz-g2lc-base/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/Renesas-RZ_G2UL-SOM-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/Renesas-RZV2L-SOM-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/Renesas-RZG2L-SOM-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "HummingBoard RZ/G2L Pro SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-sbcs-series/hummingboard-rz-g2l-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/12/HummingBoard-Pro-RZ_G2L-2025-Datasheet.pdf"
+            },
+            {
+                "family_name": "View Product",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/hummingboard-rz-g2l-sbc/"
+            },
+            {
+                "family_name": "HummingBoard RZ/V2L Pro SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-sbcs-series/hummingboard-rz-v2l-pro-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/12/HummingBoard-Pro-RZ_V2L-2025-Datasheet.pdf"
+            },
+            {
+                "family_name": "View Product",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/hummingboard-rz-v2l-pro-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2024/06/AMD-Ryzen-R8000-SOM-Product-Brief.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2026/01/Hailo-15-SoM-Datasheet-2026.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/11/HummingBoard-Hailo-15-AIOT-SBC-.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/02/HummingBoard-i.MX8M-IIOT-SBC-2025.pdf"
+            },
+            {
+                "family_name": "HummingBoard RZ/G2L IIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-sbcs-series/hummingboard-rz-g2l-iiot-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/02/HummingBoard-RZ_G2L-IIOT-SBC-2025.pdf"
+            },
+            {
+                "family_name": "View Product",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/hummingboard-rz-g2l-iot-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/12/RZ_V2N-SOM-Product-Brief-2025.pdf"
+            },
+            {
+                "family_name": "HummingBoard RZ/V2N IIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/hummingboard-rz-v2n-iiot-sbc/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/11/AMD-Ryzen-R8000-CoM6-Compact-Product-Brief-.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/11/HoneyComb-Ryzen-R8000-Product-Brief-.pdf"
+            },
+            {
+                "family_name": "AMD Embedded Computing Tech Day Bangkok",
+                "url": "https://www.solid-run.com/events/amd-embedded-computing-tech-day-bangkok/"
+            },
+            {
+                "family_name": "Events",
+                "url": "https://www.solid-run.com/events/"
+            },
+            {
+                "family_name": "Embedded World North America 2025",
+                "url": "https://www.solid-run.com/events/embedded-world-north-america-2025/"
+            },
+            {
+                "family_name": "SolidRun and the DevEco Community",
+                "url": "https://www.solid-run.com/press-releases/solidrun-and-the-deveco-community/"
+            },
+            {
+                "family_name": "Press Releases",
+                "url": "https://www.solid-run.com/press-releases/"
+            },
+            {
+                "family_name": "Advanced Engineering University 2025",
+                "url": "https://www.solid-run.com/events/advanced-engineering-university-2025/"
+            },
+            {
+                "family_name": "Windows 10 IoT Enterprise on iMX8M Plus",
+                "url": "https://www.solid-run.com/news/windows-10-iot-enterprise-on-imx8m-plus/"
+            },
+            {
+                "family_name": "News",
+                "url": "https://www.solid-run.com/news/"
+            },
+            {
+                "family_name": "SolidRun and Amarisoft Introduce Full 5G Base Stations on Embedded x86 Platform",
+                "url": "https://www.solid-run.com/press-releases/solidrun-amarisoft-5g-base-embedded-x86/"
+            },
+            {
+                "family_name": "AMD Adaptive and Embedded Technology Day 2025",
+                "url": "https://www.solid-run.com/events/amd-adaptive-and-embedded-technology-day-2025/"
+            },
+            {
+                "family_name": "Renesas Tech Day Italy",
+                "url": "https://www.solid-run.com/events/renesas-tech-day-italy/"
+            },
+            {
+                "family_name": "Renesas Tech Day Boston",
+                "url": "https://www.solid-run.com/events/renesas-tech-day-boston/"
+            },
+            {
+                "family_name": "RMA procedure",
+                "url": "https://www.solid-run.com/return-material-authorization/"
+            },
+            {
+                "family_name": "Warranty and Return Terms",
+                "url": "https://www.solid-run.com/warranty-and-return-terms/"
+            },
+            {
+                "family_name": "Terms & Conditions",
+                "url": "https://www.solid-run.com/terms-conditions/"
+            }
+        ]
+    },
+    {
+        "category": "Embedded Networking",
+        "families": [
+            {
+                "family_name": "Embedded Industrial & IoT",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/"
+            },
+            {
+                "family_name": "NXP i.MX8M Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/"
+            },
+            {
+                "family_name": "i.MX8M Plus SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-plus-som/"
+            },
+            {
+                "family_name": "i.MX8M Mini SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-mini-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-m/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M IIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8m-iiot-sbc/"
+            },
+            {
+                "family_name": "HummingBoard 8P Edge AI SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-ai-sbc/"
+            },
+            {
+                "family_name": "i.MX8 XLite SOM \u2013 V2X",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/i-mx-8xlite-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8 XLite SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8-xlite-sbc/"
+            },
+            {
+                "family_name": "AMD Ryzen R8000 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-family/"
+            },
+            {
+                "family_name": "Ryzen R8000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-som/"
+            },
+            {
+                "family_name": "Ryzen R8000 COM6 CompactNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/ryzen-r8000-com6-compact/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen R8000NEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/honeycomb-ryzen-r8000/"
+            },
+            {
+                "family_name": "Renesas RZ/V/G2 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/"
+            },
+            {
+                "family_name": "RZ/V2N SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2n-som/"
+            },
+            {
+                "family_name": "RZ/G2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2l-som/"
+            },
+            {
+                "family_name": "RZ/G2LC SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2lc-som/"
+            },
+            {
+                "family_name": "RZ/G2UL SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2ul-som/"
+            },
+            {
+                "family_name": "RZ/V2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2l-som/"
+            },
+            {
+                "family_name": "HummingBoard RZ SBCs SeriesNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/"
+            },
+            {
+                "family_name": "Embedded Networking",
+                "url": "https://www.solid-run.com/embedded-networking/"
+            },
+            {
+                "family_name": "NXP  Layerscape LX2 Family",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/"
+            },
+            {
+                "family_name": "LX2160A COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/cex7-lx2160/"
+            },
+            {
+                "family_name": "LX2-Lite SOM",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/lx2162a-som/"
+            },
+            {
+                "family_name": "ClearFog LX2-Lite SBC",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/clearfog-lx2-lite-single-board-computer-sbc/"
+            },
+            {
+                "family_name": "Marvell OCTEON TX2 CN9130 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/"
+            },
+            {
+                "family_name": "CN9132 COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cex7-cn913x-com/"
+            },
+            {
+                "family_name": "CN9130 SOM",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cn9130-som/"
+            },
+            {
+                "family_name": "ClearFog CN9130 SBC",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/clearfog-cn9130/"
+            },
+            {
+                "family_name": "AMD Ryzen V3000 Family",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-v3000-family/"
+            },
+            {
+                "family_name": "Ryzen V3000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-embedded-v3000-som/"
+            },
+            {
+                "family_name": "Ryzen V3000 CX7 COMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/ryzen-v3000-cx7-com/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen V3000NEW",
+                "url": "https://www.solid-run.com/embedded-networking/honeycomb-ryzen-v3000/"
+            },
+            {
+                "family_name": "Hailo Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hailo-family/"
+            },
+            {
+                "family_name": "Hailo-15 SOM",
+                "url": "https://www.solid-run.com/hailo-15-som/"
+            },
+            {
+                "family_name": "HummingBoard Hailo-15 AIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hummingboard-hailo-15-aiot-sbc/"
+            },
+            {
+                "family_name": "Industrial PC",
+                "url": "https://www.solid-run.com/industrial-computers/"
+            },
+            {
+                "family_name": "Bedrock RAI300NEW",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-rai300/"
+            },
+            {
+                "family_name": "Bedrock R8000",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-r8000/"
+            },
+            {
+                "family_name": "Bedrock V3000 Basic",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-v3000-basic/"
+            },
+            {
+                "family_name": "Edge Gateway",
+                "url": "https://www.solid-run.com/edge-gateway/"
+            },
+            {
+                "family_name": "CuBox-M",
+                "url": "https://www.solid-run.com/industrial-computers/cubox/"
+            },
+            {
+                "family_name": "SolidSense AIoTNEW",
+                "url": "https://www.solid-run.com/solidsense-aiot/"
+            },
+            {
+                "family_name": "SolidSense N8 IoT Gateway",
+                "url": "https://www.solid-run.com/edge-gateway-solidsense/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 8M GatewayNEW",
+                "url": "https://www.solid-run.com/iiot200-8m-gateway/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 RZ/G2L GatewayNEW",
+                "url": "https://www.solid-run.com/iiot-200-rz-g2l-gateway/"
+            },
+            {
+                "family_name": "SD-WAN & Security Edge",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/"
+            },
+            {
+                "family_name": "SolidWAN CN9131",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-cn9131-small-office/"
+            },
+            {
+                "family_name": "SolidWAN LX2162",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-lx2162-branch-office/"
+            },
+            {
+                "family_name": "Communication & Infrastructure Platforms",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/communication-infrastructure-platforms/"
+            },
+            {
+                "family_name": "ARM Servers & Workstation",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/"
+            },
+            {
+                "family_name": "HoneyComb 1U Server",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/honeycomb-servers-workstation/"
+            },
+            {
+                "family_name": "Pinout Planner Tool",
+                "url": "https://www.solid-run.com/pinout-tool/"
+            },
+            {
+                "family_name": "Customization & Branding",
+                "url": "https://www.solid-run.com/services/"
+            },
+            {
+                "family_name": "Operating Systems",
+                "url": "https://www.solid-run.com/operating-systems/"
+            },
+            {
+                "family_name": "Marvell ARMADA A388 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/"
+            },
+            {
+                "family_name": "NXP i.MX6 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/"
+            },
+            {
+                "family_name": "SolidSense N6 Indoor",
+                "url": "https://www.solid-run.com/solidsense-n6-edge-gateway/"
+            },
+            {
+                "family_name": "Aviation & Space",
+                "url": "https://www.solid-run.com/use-cases/aviation-and-space/"
+            },
+            {
+                "family_name": "Intelligent Mobility",
+                "url": "https://www.solid-run.com/use-cases/transportation/"
+            },
+            {
+                "family_name": "Industrial Automation",
+                "url": "https://www.solid-run.com/use-cases/industrial-automation/"
+            },
+            {
+                "family_name": "Medical Technology",
+                "url": "https://www.solid-run.com/use-cases/healthcare/"
+            },
+            {
+                "family_name": "Security & Defense",
+                "url": "https://www.solid-run.com/use-cases/security-and-defense/"
+            },
+            {
+                "family_name": "5G & Network Infrastructure",
+                "url": "https://www.solid-run.com/use-cases/5g-network-infrastructure/"
+            },
+            {
+                "family_name": "Edge Servers & Workstations",
+                "url": "https://www.solid-run.com/use-cases/edge-servers-and-workstations/"
+            },
+            {
+                "family_name": "Technical Support Overview",
+                "url": "https://www.solid-run.com/customer-support/"
+            },
+            {
+                "family_name": "Developer Center",
+                "url": "https://developer.resources.solid-run.com/wiki/spaces/developer/overview"
+            },
+            {
+                "family_name": "Community Forums",
+                "url": "https://community.solid-run.com/"
+            },
+            {
+                "family_name": "Quality & Reliability",
+                "url": "https://www.solid-run.com/quality/"
+            },
+            {
+                "family_name": "Product Compliance",
+                "url": "https://www.solid-run.com/quality/product-compliance/"
+            },
+            {
+                "family_name": "SKU Guide",
+                "url": "https://www.solid-run.com/solidrun-sku-guide/"
+            },
+            {
+                "family_name": "Press Room",
+                "url": "https://www.solid-run.com/press-room/"
+            },
+            {
+                "family_name": "Videos",
+                "url": "https://www.solid-run.com/videos/"
+            },
+            {
+                "family_name": "ESG: Responsibility & Sustainability",
+                "url": "https://www.solid-run.com/responsibility-sustainability/"
+            },
+            {
+                "family_name": "Corporate Business Ethics Policy",
+                "url": "https://www.solid-run.com/wp-content/uploads/2023/07/Corporate-Business-Ethics-Policy.pdf"
+            },
+            {
+                "family_name": "ESG Rating Certificate",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/02/Certificate_Emerging_EN_2024.pdf"
+            },
+            {
+                "family_name": "i.MX6 SOMs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/imx6-som/"
+            },
+            {
+                "family_name": "HummingBoard-i SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/hummingboard/"
+            },
+            {
+                "family_name": "A388 SOMs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/armada-som/"
+            },
+            {
+                "family_name": "ClearFog A388 SBCs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/clearfog/"
+            },
+            {
+                "family_name": "Industries",
+                "url": "https://www.solid-run.com/use-cases/"
+            },
+            {
+                "family_name": "Home",
+                "url": "https://www.solid-run.com"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/LX2162A-LX2-Lite-SOM-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/ClearFog-LX2-Lite-LX2162A-SBC-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2026/01/LX2160A-CEX7-Datasheet-2026.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/CN9132-COM-Express-Datasheet-Brief-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/CN913x-Evaluation-Board-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/ClearFog-CX-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/CN9130-SOM-Datasheet-10-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/ClearFog-CN9130-Base-Datasheet-10-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/A388-Datasheet-2025.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/10/ClearFog-A388-Base-Datasheet-2025-.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2024/11/Ryzen-V3000-CX7-COM-2024.pdf"
+            },
+            {
+                "family_name": "Ryzen V3000 System on ModuleNew",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-v3000-som/"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2024/06/AMD-Ryzen-V3000-SOM-Product-Brief.pdf"
+            },
+            {
+                "family_name": "Datasheet",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/04/HoneyComb-Ryzen-V3000-Product-Brief-1.pdf"
+            },
+            {
+                "family_name": "Small Cell Radio Running on Embedded Multicore ARM Webinar",
+                "url": "https://www.solid-run.com/events/small-cell-radio-running-on-embedded-multicore-arm-webinar/"
+            },
+            {
+                "family_name": "Events",
+                "url": "https://www.solid-run.com/events/"
+            },
+            {
+                "family_name": "Webinars",
+                "url": "https://www.solid-run.com/events/webinars/"
+            },
+            {
+                "family_name": "MWC Barcelona Event 2024",
+                "url": "https://www.solid-run.com/events/mwc-barcelona-event-2024/"
+            },
+            {
+                "family_name": "Unleashing the Power of Edge AI Processing Webinar",
+                "url": "https://www.solid-run.com/events/unleashing-the-power-of-edge-ai-processing-webinar/"
+            },
+            {
+                "family_name": "electronica India A Trade Fair for the Electronics Industry, Systems, Applications and Solutions",
+                "url": "https://www.solid-run.com/events/electronica-india/"
+            },
+            {
+                "family_name": "The Growing need of Industrial PCs with 10 GbE Networking Capabilities",
+                "url": "https://www.solid-run.com/news/edge-pc-with-10gbe/"
+            },
+            {
+                "family_name": "News",
+                "url": "https://www.solid-run.com/news/"
+            },
+            {
+                "family_name": "Whitepaper",
+                "url": "https://www.solid-run.com/whitepaper/"
+            },
+            {
+                "family_name": "AI Tech Day 2023",
+                "url": "https://www.solid-run.com/events/ai-tech-day-2023/"
+            },
+            {
+                "family_name": "RMA procedure",
+                "url": "https://www.solid-run.com/return-material-authorization/"
+            },
+            {
+                "family_name": "Warranty and Return Terms",
+                "url": "https://www.solid-run.com/warranty-and-return-terms/"
+            },
+            {
+                "family_name": "Terms & Conditions",
+                "url": "https://www.solid-run.com/terms-conditions/"
+            }
+        ]
+    },
+    {
+        "category": "Industrial PC",
+        "families": []
+    },
+    {
+        "category": "Edge Gateway",
+        "families": [
+            {
+                "family_name": "Embedded Industrial & IoT",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/"
+            },
+            {
+                "family_name": "NXP i.MX8M Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/"
+            },
+            {
+                "family_name": "i.MX8M Plus SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-plus-som/"
+            },
+            {
+                "family_name": "i.MX8M Mini SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/imx8m-mini-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-m/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8M IIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8m-iiot-sbc/"
+            },
+            {
+                "family_name": "HummingBoard 8P Edge AI SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-ai-sbc/"
+            },
+            {
+                "family_name": "i.MX8 XLite SOM \u2013 V2X",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/i-mx-8xlite-som/"
+            },
+            {
+                "family_name": "HummingBoard i.MX8 XLite SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx8-family/hummingboard-imx8-xlite-sbc/"
+            },
+            {
+                "family_name": "AMD Ryzen R8000 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-family/"
+            },
+            {
+                "family_name": "Ryzen R8000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/amd-ryzen-r8000-som/"
+            },
+            {
+                "family_name": "Ryzen R8000 COM6 CompactNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/ryzen-r8000-com6-compact/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen R8000NEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/honeycomb-ryzen-r8000/"
+            },
+            {
+                "family_name": "Renesas RZ/V/G2 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/"
+            },
+            {
+                "family_name": "RZ/V2N SOMNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2n-som/"
+            },
+            {
+                "family_name": "RZ/G2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2l-som/"
+            },
+            {
+                "family_name": "RZ/G2LC SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2lc-som/"
+            },
+            {
+                "family_name": "RZ/G2UL SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-g2ul-som/"
+            },
+            {
+                "family_name": "RZ/V2L SOM",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/rz-v2l-som/"
+            },
+            {
+                "family_name": "HummingBoard RZ SBCs SeriesNEW",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/renesas-rz-family/hummingboard-rz-series-sbcs/"
+            },
+            {
+                "family_name": "Embedded Networking",
+                "url": "https://www.solid-run.com/embedded-networking/"
+            },
+            {
+                "family_name": "NXP  Layerscape LX2 Family",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/"
+            },
+            {
+                "family_name": "LX2160A COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/cex7-lx2160/"
+            },
+            {
+                "family_name": "LX2-Lite SOM",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/lx2162a-som/"
+            },
+            {
+                "family_name": "ClearFog LX2-Lite SBC",
+                "url": "https://www.solid-run.com/embedded-networking/nxp-lx2160a-family/clearfog-lx2-lite-single-board-computer-sbc/"
+            },
+            {
+                "family_name": "Marvell OCTEON TX2 CN9130 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/"
+            },
+            {
+                "family_name": "CN9132 COM Express type 7",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cex7-cn913x-com/"
+            },
+            {
+                "family_name": "CN9130 SOM",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/cn9130-som/"
+            },
+            {
+                "family_name": "ClearFog CN9130 SBC",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-octeon-tx2-family/clearfog-cn9130/"
+            },
+            {
+                "family_name": "AMD Ryzen V3000 Family",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-v3000-family/"
+            },
+            {
+                "family_name": "Ryzen V3000 SOMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/amd-ryzen-embedded-v3000-som/"
+            },
+            {
+                "family_name": "Ryzen V3000 CX7 COMNEW",
+                "url": "https://www.solid-run.com/embedded-networking/ryzen-v3000-cx7-com/"
+            },
+            {
+                "family_name": "HoneyComb Ryzen V3000NEW",
+                "url": "https://www.solid-run.com/embedded-networking/honeycomb-ryzen-v3000/"
+            },
+            {
+                "family_name": "Hailo Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hailo-family/"
+            },
+            {
+                "family_name": "Hailo-15 SOM",
+                "url": "https://www.solid-run.com/hailo-15-som/"
+            },
+            {
+                "family_name": "HummingBoard Hailo-15 AIOT SBC",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/hummingboard-hailo-15-aiot-sbc/"
+            },
+            {
+                "family_name": "Industrial PC",
+                "url": "https://www.solid-run.com/industrial-computers/"
+            },
+            {
+                "family_name": "Bedrock RAI300NEW",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-rai300/"
+            },
+            {
+                "family_name": "Bedrock R8000",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-r8000/"
+            },
+            {
+                "family_name": "Bedrock V3000 Basic",
+                "url": "https://www.solid-run.com/industrial-computers/bedrock-v3000-basic/"
+            },
+            {
+                "family_name": "Edge Gateway",
+                "url": "https://www.solid-run.com/edge-gateway/"
+            },
+            {
+                "family_name": "CuBox-M",
+                "url": "https://www.solid-run.com/industrial-computers/cubox/"
+            },
+            {
+                "family_name": "SolidSense AIoTNEW",
+                "url": "https://www.solid-run.com/solidsense-aiot/"
+            },
+            {
+                "family_name": "SolidSense N8 IoT Gateway",
+                "url": "https://www.solid-run.com/edge-gateway-solidsense/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 8M GatewayNEW",
+                "url": "https://www.solid-run.com/iiot200-8m-gateway/"
+            },
+            {
+                "family_name": "IIOT \u2013 200 \u2013 RZ/G2L GatewayNEW",
+                "url": "https://www.solid-run.com/iiot-200-rz-g2l-gateway/"
+            },
+            {
+                "family_name": "SD-WAN & Security Edge",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/"
+            },
+            {
+                "family_name": "SolidWAN CN9131",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-cn9131-small-office/"
+            },
+            {
+                "family_name": "SolidWAN LX2162",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/solidwan/solidwan-lx2162-branch-office/"
+            },
+            {
+                "family_name": "Communication & Infrastructure Platforms",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/communication-infrastructure-platforms/"
+            },
+            {
+                "family_name": "ARM Servers & Workstation",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/"
+            },
+            {
+                "family_name": "HoneyComb 1U Server",
+                "url": "https://www.solid-run.com/arm-servers-networking-platforms/honeycomb-servers-workstation/"
+            },
+            {
+                "family_name": "Pinout Planner Tool",
+                "url": "https://www.solid-run.com/pinout-tool/"
+            },
+            {
+                "family_name": "Customization & Branding",
+                "url": "https://www.solid-run.com/services/"
+            },
+            {
+                "family_name": "Operating Systems",
+                "url": "https://www.solid-run.com/operating-systems/"
+            },
+            {
+                "family_name": "Marvell ARMADA A388 Family",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/"
+            },
+            {
+                "family_name": "NXP i.MX6 Family",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/"
+            },
+            {
+                "family_name": "SolidSense N6 Indoor",
+                "url": "https://www.solid-run.com/solidsense-n6-edge-gateway/"
+            },
+            {
+                "family_name": "Aviation & Space",
+                "url": "https://www.solid-run.com/use-cases/aviation-and-space/"
+            },
+            {
+                "family_name": "Intelligent Mobility",
+                "url": "https://www.solid-run.com/use-cases/transportation/"
+            },
+            {
+                "family_name": "Industrial Automation",
+                "url": "https://www.solid-run.com/use-cases/industrial-automation/"
+            },
+            {
+                "family_name": "Medical Technology",
+                "url": "https://www.solid-run.com/use-cases/healthcare/"
+            },
+            {
+                "family_name": "Security & Defense",
+                "url": "https://www.solid-run.com/use-cases/security-and-defense/"
+            },
+            {
+                "family_name": "5G & Network Infrastructure",
+                "url": "https://www.solid-run.com/use-cases/5g-network-infrastructure/"
+            },
+            {
+                "family_name": "Edge Servers & Workstations",
+                "url": "https://www.solid-run.com/use-cases/edge-servers-and-workstations/"
+            },
+            {
+                "family_name": "Technical Support Overview",
+                "url": "https://www.solid-run.com/customer-support/"
+            },
+            {
+                "family_name": "Developer Center",
+                "url": "https://developer.resources.solid-run.com/wiki/spaces/developer/overview"
+            },
+            {
+                "family_name": "Community Forums",
+                "url": "https://community.solid-run.com/"
+            },
+            {
+                "family_name": "Quality & Reliability",
+                "url": "https://www.solid-run.com/quality/"
+            },
+            {
+                "family_name": "Product Compliance",
+                "url": "https://www.solid-run.com/quality/product-compliance/"
+            },
+            {
+                "family_name": "SKU Guide",
+                "url": "https://www.solid-run.com/solidrun-sku-guide/"
+            },
+            {
+                "family_name": "Press Room",
+                "url": "https://www.solid-run.com/press-room/"
+            },
+            {
+                "family_name": "Videos",
+                "url": "https://www.solid-run.com/videos/"
+            },
+            {
+                "family_name": "ESG: Responsibility & Sustainability",
+                "url": "https://www.solid-run.com/responsibility-sustainability/"
+            },
+            {
+                "family_name": "Corporate Business Ethics Policy",
+                "url": "https://www.solid-run.com/wp-content/uploads/2023/07/Corporate-Business-Ethics-Policy.pdf"
+            },
+            {
+                "family_name": "ESG Rating Certificate",
+                "url": "https://www.solid-run.com/wp-content/uploads/2025/02/Certificate_Emerging_EN_2024.pdf"
+            },
+            {
+                "family_name": "i.MX6 SOMs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/imx6-som/"
+            },
+            {
+                "family_name": "HummingBoard-i SBCs",
+                "url": "https://www.solid-run.com/embedded-industrial-iot/nxp-i-mx6-family/hummingboard/"
+            },
+            {
+                "family_name": "A388 SOMs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/armada-som/"
+            },
+            {
+                "family_name": "ClearFog A388 SBCs",
+                "url": "https://www.solid-run.com/embedded-networking/marvell-armada-family/clearfog/"
+            },
+            {
+                "family_name": "Industries",
+                "url": "https://www.solid-run.com/use-cases/"
+            },
+            {
+                "family_name": "Home",
+                "url": "https://www.solid-run.com"
+            },
+            {
+                "family_name": "InnoVEX 2025",
+                "url": "https://www.solid-run.com/events/innovex-2025/"
+            },
+            {
+                "family_name": "Events",
+                "url": "https://www.solid-run.com/events/"
+            },
+            {
+                "family_name": "Unleashing the Power of Edge AI Processing Webinar",
+                "url": "https://www.solid-run.com/events/unleashing-the-power-of-edge-ai-processing-webinar/"
+            },
+            {
+                "family_name": "Webinars",
+                "url": "https://www.solid-run.com/events/webinars/"
+            },
+            {
+                "family_name": "SolidRun announces the new Cubox-M Based on i.MX 8M Plus SoM",
+                "url": "https://www.solid-run.com/press-releases/solidrun-announces-the-new-cubox-m-based-on-i-mx-8m-plus-modules-carriers/"
+            },
+            {
+                "family_name": "Press Releases",
+                "url": "https://www.solid-run.com/press-releases/"
+            },
+            {
+                "family_name": "Whitepaper",
+                "url": "https://www.solid-run.com/whitepaper/"
+            },
+            {
+                "family_name": "Announcing PCWL-0400 Wireless Edge Computer by PicoCELA",
+                "url": "https://www.solid-run.com/news/announcing-pcwl-0400-wireless-edge-computer-by-picocela/"
+            },
+            {
+                "family_name": "News",
+                "url": "https://www.solid-run.com/news/"
+            },
+            {
+                "family_name": "RMA procedure",
+                "url": "https://www.solid-run.com/return-material-authorization/"
+            },
+            {
+                "family_name": "Warranty and Return Terms",
+                "url": "https://www.solid-run.com/warranty-and-return-terms/"
+            },
+            {
+                "family_name": "Terms & Conditions",
+                "url": "https://www.solid-run.com/terms-conditions/"
+            }
+        ]
+    }
+]

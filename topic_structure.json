@@ -1,0 +1,20 @@
+{
+  "topics": [
+    {
+      "name": "Embedded Industrial & IoT",
+      "url": "https://www.solid-run.com/embedded-industrial-iot/"
+    },
+    {
+      "name": "Embedded Networking",
+      "url": "https://www.solid-run.com/embedded-networking/"
+    },
+    {
+      "name": "Industrial PC",
+      "url": "https://www.solid-run.com/industrial-pc/"
+    },
+    {
+      "name": "Edge Gateway",
+      "url": "https://www.solid-run.com/edge-gateway/"
+    }
+  ]
+}
